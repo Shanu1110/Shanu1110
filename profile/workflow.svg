@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 196" width="1080" height="196" role="img" aria-labelledby="title desc">
+<title id="title">Shanu Kumar Manglam | Generative AI Engineer</title>
+<desc id="desc">Agent workflow from retrieval to review, with a feedback loop for revisions.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#07192d"/><stop offset="1" stop-color="#211944"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#91a5ce" opacity=".23"/></pattern>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#62e8dc"/></marker>
+</defs>
+<rect width="1080" height="196" fill="url(#bg)" rx="18"/>
+<rect x="581" width="488" height="196" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="40" y="51" fill="#69e6db" font-weight="bold" font-size="16" letter-spacing="3">GENERATIVE AI ENGINEER</text>
+<text x="37" y="108" fill="#f7faff" font-weight="bold" font-size="41">Shanu Kumar Manglam</text>
+<text x="40" y="152" fill="#c8d4ef" font-size="21">AI agents   ·   Retrieval systems   ·   Python APIs</text>
+<g fill="none" stroke="#62e8dc" stroke-width="2.5" marker-end="url(#arr)">
+<path d="M695 87 H791"/><path d="M843 87 H939"/><path d="M961 62 V28 H673 V60" stroke-dasharray="5 5"/>
+</g>
+<g fill="#102840" stroke="#62e8dc" stroke-width="2"><circle cx="670" cy="87" r="24"/><circle cx="817" cy="87" r="24"/><circle cx="964" cy="87" r="24" stroke="#c0a8ff"/></g>
+<g fill="none" stroke="#edf5ff" stroke-width="3" stroke-linecap="round"><circle cx="667" cy="84" r="8"/><path d="M673 90l8 8 M805 87h24 M817 75v24 M954 87l7 7 13-15"/></g>
+<g fill="#e5eaff" font-size="18" text-anchor="middle"><text x="670" y="147">Retrieve</text><text x="817" y="147">Combine</text><text x="964" y="147">Review</text></g>
+</g></svg>
