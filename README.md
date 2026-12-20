@@ -1,44 +1,17 @@
-<h1 align="center">Hi 👋, I'm Shanu Kumar Manglam</h1>
-<h3 align="center">Focusing On Gen AI and Data Science</h3>
+# Shanu Kumar Manglam
 
-<p align="left"> 
-  <a href="https://twitter.com/1110_shanu" target="_blank"><img src="https://img.shields.io/twitter/follow/@1110_shanu?logo=twitter&style=for-the-badge" alt="@1110_shanu" /></a> 
-  <a href="https://www.linkedin.com/in/shanu-kumar-manglam-93b345221/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/shanukr1110/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-</p>
+**Generative AI & Agentic AI Engineer** · Python · LangGraph · RAG · FastAPI
 
-- 🔭 I’m currently working on **Generative AI and Intelligent Agent Systems**
-- 🌱 I’m currently learning **LangGraph, MCP, A2A, Google Agent Development Kit (ADK), Cloud Run, and AWS**
-- 👯 I’m looking to collaborate on **Advanced Gen AI Projects and RAG Architectures**
-- 💬 Ask me about **Python, LangChain, APIs, RAG, and Machine Learning**
-- 📫 How to reach me **Shanukr44150@gmail.com**
+I build AI agents that pause for human review and search systems that show the evidence behind each answer. Former Programmer Analyst Trainee at Cognizant. Open to full-time roles in India.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/1110_shanu" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@1110_shanu" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/shanu-kumar-manglam-93b345221/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/shanu1110" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="30" width="40" /></a>
-<a href="https://leetcode.com/shanukr1110/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/shanukr44150" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks" height="30" width="40" /></a>
-<a href="https://discord.com/users/shanu1110_86568" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40" /></a>
-</p>
+**[Try Talent Market Scout](https://shanu-talent-scout.streamlit.app/)** · [All demos](https://shanu1110.github.io/Portfolio-Shanu/demos/) · [Portfolio & résumé](https://shanu1110.github.io/Portfolio-Shanu/) · [LinkedIn](https://www.linkedin.com/in/shanu1110/) · [Email](mailto:Shanukr44150@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a> 
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a> 
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a> 
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" width="40" height="40"/></a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a> 
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/></a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a> 
-</p>
+## Selected projects
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shanu1110&show_icons=true&locale=en&layout=compact" alt="shanu1110" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shanu1110&show_icons=true&locale=en" alt="shanu1110" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shanu1110&" alt="shanu1110" /></p>
+| Project | What to look for |
+| --- | --- |
+| **[Talent Market Scout](https://github.com/Shanu1110/talent-market-scout)** | A LangGraph agent clarifies ambiguous searches and flags salary estimates based on too few job ads. [See the integration tests](https://github.com/Shanu1110/talent-market-scout/blob/HEAD/test_integration.py) |
+| **[Enterprise Hybrid RAG](https://github.com/Shanu1110/Enterprise-Hybrid-RAG-System)** | Compare keyword and vector search on policy documents. Reciprocal rank fusion combines BM25 and pgvector results. |
+| **[Supplier Intelligence](https://github.com/Shanu1110/Supplier-Intelligence-Agentic-System)** | Follow a supplier risk assessment from agent tool calls through human approval using LangGraph and MCP. |
+| **[HealthBot](https://github.com/Shanu1110/HealthBot-Patient-Education-Assistant)** | Inspect the route, sources and guardrails behind a patient education response alongside the answer. |
+| **[PredictGuard AI](https://github.com/Shanu1110/PredictGuard-AI)** | Explore the trade-off between missed equipment failures and false alarms. The model scored **0.903 average precision** on a synthetic benchmark of 2,000 records with 68 failures. |
