@@ -1,0 +1,47 @@
+name: Refresh portfolio screenshots
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/demo-previews.yml']
+permissions:
+  contents: write
+jobs:
+  capture:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python -m pip install playwright==1.55.0
+          playwright install chromium
+      - name: Capture the public demo panels
+        run: |
+          mkdir -p previews
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for name in ('scout', 'rag', 'supplier', 'healthbot', 'predictguard'):
+                  page = browser.new_page(viewport={'width': 1200, 'height': 900})
+                  page.goto('https://shanu1110.github.io/Portfolio-Shanu/demos/#' + name, wait_until='domcontentloaded')
+                  panel = page.locator('section#' + name)
+                  panel.wait_for(state='visible')
+                  page.evaluate('document.fonts.ready')
+                  box = panel.bounding_box()
+                  page.screenshot(path=f'previews/{name}.png', animations='disabled', full_page=True,
+                                  clip={**box, 'height': min(660, box['height'])})
+                  page.close()
+              browser.close()
+          PY
+      - name: Publish only the five preview images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add previews/{scout,rag,supplier,healthbot,predictguard}.png
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh screenshots from the public portfolio demos'
+          gh auth setup-git
+          git push origin HEAD:main
